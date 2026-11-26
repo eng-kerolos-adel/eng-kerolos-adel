@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 174" width="100%" role="img" aria-label="Vote Next KeroCodes Video">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="1" y="1" width="1198" height="172" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="22" y="27" class="mono" font-size="11" font-weight="700" fill="#64748b">COMMUNITY TOPIC POLL · NEXT KEROCODES EPISODE</text>
+  <text x="1178" y="27" text-anchor="end" class="mono" font-size="11" fill="#0184ff">0 TOTAL VOTES</text>
+  <g transform="translate(20, 46)">
+    <rect x="0" y="0" width="574" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="16" y="20" class="sans" font-size="13" font-weight="700" fill="#0f172a">System Design Deep Dive</text>
+    <text x="558" y="20" text-anchor="end" class="mono" font-size="11" fill="#0184ff">0% · 0 votes</text>
+    <rect x="16" y="30" width="542" height="6" rx="3" fill="#e2e8f0"/>
+    
+  </g>
+  <g transform="translate(606, 46)">
+    <rect x="0" y="0" width="574" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="16" y="20" class="sans" font-size="13" font-weight="700" fill="#0f172a">Flutter Clean Architecture</text>
+    <text x="558" y="20" text-anchor="end" class="mono" font-size="11" fill="#0184ff">0% · 0 votes</text>
+    <rect x="16" y="30" width="542" height="6" rx="3" fill="#e2e8f0"/>
+    
+  </g>
+  <g transform="translate(20, 104)">
+    <rect x="0" y="0" width="574" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="16" y="20" class="sans" font-size="13" font-weight="700" fill="#0f172a">Next.js Production Security</text>
+    <text x="558" y="20" text-anchor="end" class="mono" font-size="11" fill="#0184ff">0% · 0 votes</text>
+    <rect x="16" y="30" width="542" height="6" rx="3" fill="#e2e8f0"/>
+    
+  </g>
+  <g transform="translate(606, 104)">
+    <rect x="0" y="0" width="574" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="16" y="20" class="sans" font-size="13" font-weight="700" fill="#0f172a">Build an Enterprise CLI in TS</text>
+    <text x="558" y="20" text-anchor="end" class="mono" font-size="11" fill="#0184ff">0% · 0 votes</text>
+    <rect x="16" y="30" width="542" height="6" rx="3" fill="#e2e8f0"/>
+    
+  </g>
+</svg>

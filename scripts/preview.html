@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-viewport="desktop">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kerolos Adel — GitHub Profile Local Preview Studio</title>
+  <style>
+    :root {
+      --bg: #07090e;
+      --surface: #0c0e14;
+      --border: #1f2937;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #0184ff;
+    }
+    html[data-theme="light"] {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --border: #cbd5e1;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0184ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 20px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .group { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .brand { font-weight: 700; font-size: 14px; letter-spacing: -0.2px; }
+    .brand span { color: var(--accent); }
+    button {
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .canvas {
+      max-width: 1040px;
+      margin: 24px auto 64px;
+      padding: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      transition: max-width 0.2s ease;
+    }
+    html[data-viewport="mobile"] .canvas {
+      max-width: 390px;
+      padding: 12px;
+    }
+    .stack { display: flex; flex-direction: column; gap: 16px; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    html[data-viewport="mobile"] .grid-2 { grid-template-columns: 1fr; }
+    img { width: 100%; height: auto; display: block; border-radius: 12px; }
+    h2 {
+      margin: 8px 0 2px;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div class="brand"><span>kerodev</span> · Local SVG Preview Studio</div>
+    <div class="group">
+      <button id="tab-full" class="active" onclick="setTab('full')">Full Profile</button>
+      <button id="tab-brief" onclick="setTab('brief')">60s Brief</button>
+      <button id="tab-card" onclick="setTab('card')">Social Exports (LinkedIn + OG)</button>
+    </div>
+    <div class="group">
+      <button id="vp-desktop" class="active" onclick="setViewport('desktop')">Desktop (1040px)</button>
+      <button id="vp-mobile" onclick="setViewport('mobile')">Mobile (390px)</button>
+      <button id="theme-toggle" onclick="toggleTheme()">Switch to Light</button>
+    </div>
+  </div>
+
+  <main class="canvas">
+    <section id="view-full" class="stack">
+      <img data-themed="../assets/generated/hero-live-{theme}.svg" alt="Live Hero" />
+      <h2>Telemetry, Commits &amp; Rhythm</h2>
+      <img data-themed="../assets/generated/telemetry-{theme}.svg" alt="Telemetry" />
+      <img data-themed="../assets/generated/activity-{theme}.svg" alt="Activity" />
+      <img data-themed="../assets/generated/rhythm-{theme}.svg" alt="Rhythm" />
+      <img data-themed="../assets/generated/snake-{theme}.svg" alt="Snake" />
+      <img data-themed="../assets/generated/uptime-{theme}.svg" alt="Uptime" />
+
+      <h2>Spotlight &amp; MNIS Architecture</h2>
+      <img data-themed="../assets/generated/spotlight-{theme}.svg" alt="Spotlight" />
+      <img data-themed="../assets/generated/mnis-{theme}.svg" alt="MNIS" />
+
+      <h2>Bento Projects, Tradeoffs &amp; OSS Matrix</h2>
+      <div class="grid-2">
+        <img data-themed="../assets/projects/daktoorak-{theme}.svg" alt="Daktoorak" />
+        <img data-themed="../assets/projects/dawa2i-{theme}.svg" alt="Dawa2i" />
+        <img data-themed="../assets/projects/kerodev-cli-{theme}.svg" alt="kerodev-cli" />
+        <img data-themed="../assets/projects/next-rtl-starter-{theme}.svg" alt="next-rtl-starter" />
+      </div>
+      <img data-themed="../assets/tradeoffs-{theme}.svg" alt="Tradeoffs" />
+      <img data-themed="../assets/generated/oss-{theme}.svg" alt="OSS Matrix" />
+
+      <h2>KeroCodes Videos, Challenge, Poll &amp; Guestbook</h2>
+      <div class="grid-2">
+        <img data-themed="../assets/generated/yt-0-{theme}.svg" alt="Video 1" />
+        <img data-themed="../assets/generated/yt-1-{theme}.svg" alt="Video 2" />
+        <img data-themed="../assets/generated/yt-2-{theme}.svg" alt="Video 3" />
+        <img data-themed="../assets/generated/yt-3-{theme}.svg" alt="Video 4" />
+      </div>
+      <img data-themed="../assets/generated/challenge-{theme}.svg" alt="Challenge" />
+      <img data-themed="../assets/generated/poll-{theme}.svg" alt="Video Poll" />
+      <img data-themed="../assets/generated/guestbook-{theme}.svg" alt="Guestbook" />
+
+      <h2>Stack, Tech Radar, Endorsements, Testimonials &amp; Dock</h2>
+      <img data-themed="../assets/stack-{theme}.svg" alt="Stack" />
+      <img data-themed="../assets/radar-{theme}.svg" alt="Tech Radar" />
+      <img data-themed="../assets/generated/endorsements-{theme}.svg" alt="Endorsements" />
+      <img data-themed="../assets/testimonials-{theme}.svg" alt="Testimonials" />
+      <div class="grid-2">
+        <img data-themed="../assets/dock/hire-{theme}.svg" alt="Hire" />
+        <img data-themed="../assets/dock/writing-{theme}.svg" alt="Writing" />
+        <img data-themed="../assets/dock/youtube-{theme}.svg" alt="YouTube" />
+        <img data-themed="../assets/dock/cli-{theme}.svg" alt="CLI" />
+      </div>
+      <img data-themed="../assets/footer-{theme}.svg" alt="Footer" />
+    </section>
+
+    <section id="view-brief" class="stack hidden">
+      <img data-themed="../assets/generated/hero-live-{theme}.svg" alt="Live Hero" />
+      <img data-themed="../assets/generated/telemetry-{theme}.svg" alt="Telemetry" />
+      <img data-themed="../assets/tradeoffs-{theme}.svg" alt="Tradeoffs" />
+      <img data-themed="../assets/testimonials-{theme}.svg" alt="Testimonials" />
+      <img data-themed="../assets/footer-{theme}.svg" alt="Footer" />
+    </section>
+
+    <section id="view-card" class="stack hidden">
+      <h2>LinkedIn Cover Banner (1584×396)</h2>
+      <img src="../assets/generated/linkedin-banner.svg" alt="LinkedIn Banner" />
+      <h2>X / Facebook Cover Banner (1500×500)</h2>
+      <img src="../assets/generated/x-banner.svg" alt="X Banner" />
+      <h2>Shareable Developer Business Card (1200×630)</h2>
+      <img src="../assets/generated/business-card.svg" alt="Business Card" />
+      <h2>YouTube Channel Banner (2560×1440 — Safe Zone Centered)</h2>
+      <img src="../assets/generated/youtube-banner.svg" alt="YouTube Banner" />
+    </section>
+  </main>
+
+  <script>
+    let currentTheme = "dark";
+    function syncImages() {
+      document.querySelectorAll("img[data-themed]").forEach((img) => {
+        img.src = img.dataset.themed.replace("{theme}", currentTheme);
+      });
+    }
+    function toggleTheme() {
+      currentTheme = currentTheme === "dark" ? "light" : "dark";
+      document.documentElement.dataset.theme = currentTheme;
+      document.getElementById("theme-toggle").textContent =
+        currentTheme === "dark" ? "Switch to Light" : "Switch to Dark";
+      syncImages();
+    }
+    function setViewport(vp) {
+      document.documentElement.dataset.viewport = vp;
+      document.getElementById("vp-desktop").classList.toggle("active", vp === "desktop");
+      document.getElementById("vp-mobile").classList.toggle("active", vp === "mobile");
+    }
+    function setTab(tab) {
+      ["full", "brief", "card"].forEach((t) => {
+        document.getElementById(`view-${t}`).classList.toggle("hidden", t !== tab);
+        document.getElementById(`tab-${t}`).classList.toggle("active", t === tab);
+      });
+    }
+    syncImages();
+  </script>
+</body>
+</html>

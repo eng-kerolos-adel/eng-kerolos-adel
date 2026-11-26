@@ -1,0 +1,29 @@
+name: Sign Profile Guestbook
+description: Leave a short note on Kerolos Adel's GitHub Profile (published once approved)
+title: "[Guestbook] "
+labels: ["guestbook"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Leave a quick hello, feedback, or note! Once approved, your GitHub avatar and message will appear on the profile Guestbook.
+  - type: dropdown
+    id: emoji
+    attributes:
+      label: Emoji
+      options:
+        - "👋"
+        - "🔥"
+        - "💡"
+        - "🚀"
+        - "❤️"
+    validations:
+      required: true
+  - type: input
+    id: message
+    attributes:
+      label: Message
+      description: Short note (max 110 characters)
+      placeholder: "Great work on KeroCodes and kerodev-cli!"
+    validations:
+      required: true

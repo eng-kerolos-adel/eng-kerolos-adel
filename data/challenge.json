@@ -1,0 +1,24 @@
+{
+  "id": "merkle-tree-01",
+  "weekIndex": 0,
+  "anchorWeek": 2969,
+  "title": "Merkle Tree Integrity Check",
+  "promptLines": [
+    "A 10 GB file is split into 1,000,000 chunks inside a Merkle Tree.",
+    "Exactly 1 byte changes. How many hashes must you check to pinpoint it?"
+  ],
+  "options": {
+    "A": "O(1) — 1 hash check",
+    "B": "O(log N) — ~20 checks",
+    "C": "O(N) — 1M hash checks"
+  },
+  "correct": "B",
+  "explanation": "Merkle Trees narrow down a single modified chunk in O(log2 N) steps — for 1,000,000 chunks, log2(1,000,000) is ~20 hashes!",
+  "videoUrl": "https://www.youtube.com/watch?v=CIx-NtBT1Wg",
+  "repoUrl": "https://github.com/eng-kerolos-adel/merkle-tree-ts",
+  "totalAttempts": 0,
+  "correctCount": 0,
+  "attemptedUsers": [],
+  "solvers": [],
+  "hallOfFame": {}
+}
