@@ -13,7 +13,7 @@
     <text x="360" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#0184ff">★ 0 · 0 forks</text>
     <text x="18" y="50" class="sans" font-size="11.5" fill="#475569">A production-ready Flutter template with Riverpod,…</text>
     <text x="18" y="72" class="mono" font-size="10" fill="#64748b">Dart</text>
-    <text x="360" y="72" text-anchor="end" class="mono" font-size="10" fill="#64748b">updated 3mo ago</text>
+    <text x="360" y="72" text-anchor="end" class="mono" font-size="10" fill="#64748b">updated 5mo ago</text>
   </g>
   <g transform="translate(412, 46)">
     <rect x="0" y="0" width="376" height="88" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
@@ -22,7 +22,7 @@
     <text x="360" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#0184ff">★ 3 · 1 forks</text>
     <text x="18" y="50" class="sans" font-size="11.5" fill="#475569">Build &amp; package macOS apps from Windows via cloud r…</text>
     <text x="18" y="72" class="mono" font-size="10" fill="#64748b">Shell</text>
-    <text x="360" y="72" text-anchor="end" class="mono" font-size="10" fill="#64748b">updated 2mo ago</text>
+    <text x="360" y="72" text-anchor="end" class="mono" font-size="10" fill="#64748b">updated 4mo ago</text>
   </g>
   <g transform="translate(804, 46)">
     <rect x="0" y="0" width="376" height="88" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
@@ -38,7 +38,7 @@
     <circle cx="18" cy="24" r="4.5" fill="#3178c6"/>
     <text x="30" y="28" class="sans" font-size="14" font-weight="700" fill="#0f172a">merkle-tree-ts</text>
     <text x="360" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#0184ff">★ 0 · 0 forks</text>
-    <text x="18" y="50" class="sans" font-size="11.5" fill="#475569">TypeScript Merkle Tree implementation for O(log N)…</text>
+    <text x="18" y="50" class="sans" font-size="11.5" fill="#475569">TypeScript Merkle Tree for O(log N) data integrity…</text>
     <text x="18" y="72" class="mono" font-size="10" fill="#64748b">TypeScript</text>
     <text x="360" y="72" text-anchor="end" class="mono" font-size="10" fill="#64748b">updated 3d ago</text>
   </g>

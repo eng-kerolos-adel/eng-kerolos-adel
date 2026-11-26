@@ -33,21 +33,21 @@
     <g transform="translate(18, 88)">
       <rect x="0" y="0" width="244" height="7" rx="3.5" fill="#1e293b"/>
       <g clip-path="url(#langBarClip_dark)">
-        <rect x="0" y="0" width="142" height="7" fill="#3178c6"/>
-      <rect x="142" y="0" width="41" height="7" fill="#00B4AB"/>
-      <rect x="183" y="0" width="41" height="7" fill="#f1e05a"/>
-      <rect x="224" y="0" width="20" height="7" fill="#3572A5"/>
+        <rect x="0" y="0" width="105" height="7" fill="#3178c6"/>
+      <rect x="105" y="0" width="76" height="7" fill="#f1e05a"/>
+      <rect x="181" y="0" width="46" height="7" fill="#563d7c"/>
+      <rect x="227" y="0" width="17" height="7" fill="#00B4AB"/>
       </g>
     </g>
     <g transform="translate(18, 114)">
       <circle cx="4" cy="4" r="3.5" fill="#3178c6"/>
-      <text x="11" y="8" class="mono" font-size="10" fill="#cbd5e1">TS 58%</text>
-      <circle cx="66" cy="4" r="3.5" fill="#00B4AB"/>
-      <text x="73" y="8" class="mono" font-size="10" fill="#cbd5e1">Dart 17%</text>
-      <circle cx="128" cy="4" r="3.5" fill="#f1e05a"/>
-      <text x="135" y="8" class="mono" font-size="10" fill="#cbd5e1">JS 17%</text>
-      <circle cx="190" cy="4" r="3.5" fill="#3572A5"/>
-      <text x="197" y="8" class="mono" font-size="10" fill="#cbd5e1">Py 8%</text>
+      <text x="11" y="8" class="mono" font-size="10" fill="#cbd5e1">TS 43%</text>
+      <circle cx="66" cy="4" r="3.5" fill="#f1e05a"/>
+      <text x="73" y="8" class="mono" font-size="10" fill="#cbd5e1">JS 31%</text>
+      <circle cx="128" cy="4" r="3.5" fill="#563d7c"/>
+      <text x="135" y="8" class="mono" font-size="10" fill="#cbd5e1">CSS 19%</text>
+      <circle cx="190" cy="4" r="3.5" fill="#00B4AB"/>
+      <text x="197" y="8" class="mono" font-size="10" fill="#cbd5e1">Dart 7%</text>
     </g>
   </g>
 
