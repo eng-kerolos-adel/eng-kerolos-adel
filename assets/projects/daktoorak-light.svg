@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 264" width="100%" role="img" aria-label="Daktoorak — Smart Doctor Booking Platform">
+  <defs>
+    <radialGradient id="dakGlowL" cx="86%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#0184ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0184ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="1" y="1" width="578" height="262" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="1" y="1" width="578" height="262" rx="14" fill="url(#dakGlowL)"/>
+  <rect x="24" y="1" width="96" height="3" rx="1.5" fill="#0184ff"/>
+
+  <!-- Left Content -->
+  <g transform="translate(24, 28)">
+    <text x="0" y="10" class="mono" font-size="10.5" font-weight="700" fill="#0184ff">PRODUCTION MOBILE · HEALTHCARE</text>
+    <text x="0" y="46" class="sans" font-size="28" font-weight="800" fill="#0f172a">Daktoorak</text>
+    <text x="0" y="76" class="sans" font-size="13" fill="#475569">Dual-interface telemedicine app in Egypt</text>
+    <text x="0" y="95" class="sans" font-size="13" fill="#475569">with HD Agora video, Firebase chat &amp; Paymob.</text>
+
+    <!-- Tech Pills -->
+    <g transform="translate(0, 122)" class="mono" font-size="10.5">
+      <rect x="0" y="0" width="66" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+      <text x="33" y="15.5" text-anchor="middle" fill="#334155">Flutter</text>
+
+      <rect x="74" y="0" width="74" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+      <text x="111" y="15.5" text-anchor="middle" fill="#334155">Riverpod</text>
+
+      <rect x="156" y="0" width="58" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+      <text x="185" y="15.5" text-anchor="middle" fill="#334155">Agora</text>
+
+      <rect x="222" y="0" width="62" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+      <text x="253" y="15.5" text-anchor="middle" fill="#334155">Paymob</text>
+    </g>
+
+    <text x="0" y="202" class="mono" font-size="12" font-weight="700" fill="#0184ff">Case Study →</text>
+  </g>
+
+  <!-- Right Mobile Wireframe -->
+  <g transform="translate(384, 24)">
+    <rect x="0" y="0" width="166" height="216" rx="18" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect x="58" y="8" width="50" height="5" rx="2.5" fill="#cbd5e1"/>
+
+    <rect x="12" y="24" width="142" height="68" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="34" cy="48" r="13" fill="#eff6ff" stroke="#0184ff"/>
+    <circle cx="43" cy="57" r="4" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+    <rect x="56" y="38" width="72" height="7" rx="3.5" fill="#0f172a"/>
+    <rect x="56" y="51" width="52" height="5" rx="2.5" fill="#94a3b8"/>
+    <rect x="22" y="70" width="54" height="14" rx="4" fill="#ecfdf5"/>
+    <text x="49" y="80" text-anchor="middle" class="mono" font-size="8" fill="#059669">HD VIDEO</text>
+    <rect x="82" y="70" width="60" height="14" rx="4" fill="#eff6ff"/>
+    <text x="112" y="80" text-anchor="middle" class="mono" font-size="8" fill="#0284c7">LIVE CHAT</text>
+
+    <text x="14" y="112" class="mono" font-size="8.5" fill="#64748b">SLOTS TODAY</text>
+    <rect x="12" y="120" width="43" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="33.5" y="134" text-anchor="middle" class="mono" font-size="8.5" fill="#475569">16:00</text>
+    <rect x="61" y="120" width="44" height="22" rx="6" fill="#0184ff"/>
+    <text x="83" y="134" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#ffffff">17:30</text>
+    <rect x="111" y="120" width="43" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="132.5" y="134" text-anchor="middle" class="mono" font-size="8.5" fill="#475569">19:00</text>
+
+    <rect x="12" y="156" width="142" height="42" rx="9" fill="#ffffff" stroke="#cbd5e1"/>
+    <rect x="22" y="167" width="62" height="6" rx="3" fill="#475569"/>
+    <rect x="22" y="179" width="40" height="5" rx="2.5" fill="#94a3b8"/>
+    <rect x="96" y="166" width="48" height="22" rx="6" fill="#eff6ff" stroke="#0184ff"/>
+    <text x="120" y="180" text-anchor="middle" class="mono" font-size="8" font-weight="700" fill="#0184ff">PAYMOB</text>
+  </g>
+</svg>

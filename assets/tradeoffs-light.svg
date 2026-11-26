@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 212" width="100%" role="img" aria-label="Architecture Tradeoffs and Engineering Decisions">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="210" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="22" y="28" class="mono" font-size="11" font-weight="700" fill="#475569">ARCHITECTURE TRADEOFFS · WHY I PICKED X OVER Y</text>
+  <text x="1178" y="28" text-anchor="end" class="mono" font-size="11" fill="#0184ff">ENGINEERING RATIONALE</text>
+
+  <!-- Card 1: Daktoorak -->
+  <g transform="translate(20, 44)">
+    <rect x="0" y="0" width="376" height="148" rx="11" fill="#ffffff" stroke="#cbd5e1"/>
+    <rect x="0" y="0" width="376" height="3" rx="1.5" fill="#0184ff"/>
+    <text x="18" y="26" class="mono" font-size="10.5" font-weight="700" fill="#0184ff">01 · DAKTOORAK TELEMEDICINE</text>
+    <text x="18" y="50" class="sans" font-size="15" font-weight="700" fill="#0f172a">Riverpod &gt; BLoC · Agora &gt; Jitsi</text>
+    <text x="18" y="78" class="sans" font-size="12.5" fill="#334155">Compile-safe dependency graph without</text>
+    <text x="18" y="96" class="sans" font-size="12.5" fill="#334155">BLoC boilerplate, paired with Agora WebRTC</text>
+    <text x="18" y="114" class="sans" font-size="12.5" fill="#334155">for resilient HD calls on 3G/4G Egypt networks.</text>
+    <text x="18" y="136" class="mono" font-size="10" fill="#64748b">Tradeoff: lower ceremony · higher call reliability</text>
+  </g>
+
+  <!-- Card 2: Dawa2i -->
+  <g transform="translate(412, 44)">
+    <rect x="0" y="0" width="376" height="148" rx="11" fill="#ffffff" stroke="#cbd5e1"/>
+    <rect x="0" y="0" width="376" height="3" rx="1.5" fill="#059669"/>
+    <text x="18" y="26" class="mono" font-size="10.5" font-weight="700" fill="#059669">02 · DAWA2I MEDICATION</text>
+    <text x="18" y="50" class="sans" font-size="15" font-weight="700" fill="#0f172a">Offline-First SQLite &gt; Cloud Sync</text>
+    <text x="18" y="78" class="sans" font-size="12.5" fill="#334155">Medication reminders cannot fail when Wi-Fi</text>
+    <text x="18" y="96" class="sans" font-size="12.5" fill="#334155">drops. Local SQLite + OS-level scheduled</text>
+    <text x="18" y="114" class="sans" font-size="12.5" fill="#334155">notifications guarantee zero missed doses.</text>
+    <text x="18" y="136" class="mono" font-size="10" fill="#64748b">Tradeoff: zero server bill · instant 0ms reads</text>
+  </g>
+
+  <!-- Card 3: next-rtl-starter -->
+  <g transform="translate(804, 44)">
+    <rect x="0" y="0" width="376" height="148" rx="11" fill="#ffffff" stroke="#cbd5e1"/>
+    <rect x="0" y="0" width="376" height="3" rx="1.5" fill="#7c3aed"/>
+    <text x="18" y="26" class="mono" font-size="10.5" font-weight="700" fill="#7c3aed">03 · NEXTJS-RTL-STARTER</text>
+    <text x="18" y="50" class="sans" font-size="15" font-weight="700" fill="#0f172a">CSS Logical Props + next-intl v4</text>
+    <text x="18" y="78" class="sans" font-size="12.5" fill="#334155">Avoids client-side direction flicker by resolving</text>
+    <text x="18" y="96" class="sans" font-size="12.5" fill="#334155">locale + dir="rtl" on the server using Tailwind</text>
+    <text x="18" y="114" class="sans" font-size="12.5" fill="#334155">v4 logical utilities (ms/me, ps/pe) everywhere.</text>
+    <text x="18" y="136" class="mono" font-size="10" fill="#64748b">Tradeoff: zero CLS · native AR/EN symmetry</text>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 108" width="100%" role="img" aria-label="Hire Kerolos Adel">
+  <defs>
+    <linearGradient id="footerBgLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="footerLineLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0184ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0184ff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="106" rx="14" fill="url(#footerBgLight)" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="260" y="1" width="680" height="2.5" fill="url(#footerLineLight)"/>
+
+  <text x="600" y="47" text-anchor="middle" class="sans" font-size="19" font-weight="700" fill="#0f172a">
+    Have a product worth building? Let's ship something inevitable.
+  </text>
+  <text x="600" y="76" text-anchor="middle" class="mono" font-size="13" fill="#0184ff">
+    kerolos-adel.vercel.app/en/hire  <tspan fill="#94a3b8">·</tspan>  <tspan fill="#475569">@kero-codes</tspan>  <tspan fill="#94a3b8">·</tspan>  <tspan fill="#475569">Cairo, Egypt</tspan>
+  </text>
+</svg>

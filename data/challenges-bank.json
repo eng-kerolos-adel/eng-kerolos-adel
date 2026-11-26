@@ -1,0 +1,138 @@
+[
+  {
+    "id": "merkle-tree-01",
+    "title": "Merkle Tree Integrity Check",
+    "promptLines": [
+      "A 10 GB file is split into 1,000,000 chunks inside a Merkle Tree.",
+      "Exactly 1 byte changes. How many hashes must you check to pinpoint it?"
+    ],
+    "options": {
+      "A": "O(1) — 1 hash check",
+      "B": "O(log N) — ~20 checks",
+      "C": "O(N) — 1M hash checks"
+    },
+    "correct": "B",
+    "explanation": "Merkle Trees narrow down a single modified chunk in O(log2 N) steps — for 1,000,000 chunks, log2(1,000,000) is ~20 hashes!",
+    "videoUrl": "https://www.youtube.com/watch?v=CIx-NtBT1Wg",
+    "repoUrl": "https://github.com/eng-kerolos-adel/merkle-tree-ts"
+  },
+  {
+    "id": "bloom-filter-02",
+    "title": "Bloom Filter Membership Guarantee",
+    "promptLines": [
+      "A Bloom Filter checks if a username is already taken across 100M records.",
+      "If the Bloom Filter returns 'NOT PRESENT', what can you guarantee?"
+    ],
+    "options": {
+      "A": "It might still exist (false negative)",
+      "B": "It is 100% definitely NOT present",
+      "C": "You must still query the DB to be sure"
+    },
+    "correct": "B",
+    "explanation": "Bloom Filters can produce false positives, but they NEVER produce false negatives — 'NOT PRESENT' is 100% certain!",
+    "videoUrl": "https://www.youtube.com/watch?v=9h5QFJCBd5M",
+    "repoUrl": "https://github.com/eng-kerolos-adel/bloom-filter-redis"
+  },
+  {
+    "id": "tab-sync-03",
+    "title": "Zero-Backend Cross-Tab Sync",
+    "promptLines": [
+      "You want instant logout & theme sync across open browser tabs on the same origin",
+      "without WebSockets or polling a backend. Which native Web API solves this?"
+    ],
+    "options": {
+      "A": "navigator.sendBeacon()",
+      "B": "BroadcastChannel API",
+      "C": "IntersectionObserver API"
+    },
+    "correct": "B",
+    "explanation": "BroadcastChannel lets same-origin tabs, iframes, and workers exchange messages instantaneously in ~3 lines of JS.",
+    "videoUrl": "https://www.youtube.com/watch?v=s4D0_qzVEEM",
+    "repoUrl": "https://github.com/eng-kerolos-adel/tab-sync"
+  },
+  {
+    "id": "web-sec-04",
+    "title": "JWT Cookie XSS Hardening",
+    "promptLines": [
+      "You store a session token in the browser and want to block JavaScript",
+      "(and XSS scripts) from ever reading it via document.cookie. What flag stops it?"
+    ],
+    "options": {
+      "A": "SameSite=Strict alone",
+      "B": "HttpOnly",
+      "C": "Max-Age=3600"
+    },
+    "correct": "B",
+    "explanation": "HttpOnly prevents client-side scripts from accessing the cookie via document.cookie, while SameSite mitigates CSRF.",
+    "videoUrl": "https://www.youtube.com/watch?v=3W0Y5idDpM0",
+    "repoUrl": "https://github.com/eng-kerolos-adel/web-security-top5"
+  },
+  {
+    "id": "otp-ux-05",
+    "title": "Production OTP Input Engineering",
+    "promptLines": [
+      "A user copies a 6-digit OTP SMS and pastes it into box #1 of a React OTP screen.",
+      "What prevents sluggish UX and ensures instant auto-submit?"
+    ],
+    "options": {
+      "A": "6 uncontrolled refs + onPaste split",
+      "B": "Re-rendering the form per keystroke",
+      "C": "Disabling paste on the input"
+    },
+    "correct": "A",
+    "explanation": "Handling onPaste across 6 digit slots, distributing characters cleanly, and using autocomplete='one-time-code' makes OTP frictionless.",
+    "videoUrl": "https://kerolos-adel.vercel.app/en/writing/otp-mastery",
+    "repoUrl": "https://kerolos-adel.vercel.app/en/writing/otp-mastery"
+  },
+  {
+    "id": "next-perf-06",
+    "title": "Next.js LCP & Bundle Budget",
+    "promptLines": [
+      "Your Next.js landing page hero image is lazy-loaded and LCP is 3.8s.",
+      "What is the highest-impact fix for your above-the-fold hero image?"
+    ],
+    "options": {
+      "A": "Set loading='lazy' on the hero",
+      "B": "Use next/image with priority",
+      "C": "Convert hero into a Client Component"
+    },
+    "correct": "B",
+    "explanation": "Above-the-fold LCP images should NEVER be lazy-loaded — setting priority preloads the image immediately.",
+    "videoUrl": "https://kerolos-adel.vercel.app/en/writing/web-performance",
+    "repoUrl": "https://kerolos-adel.vercel.app/en/writing/web-performance"
+  },
+  {
+    "id": "riverpod-07",
+    "title": "Flutter Riverpod Event Callbacks",
+    "promptLines": [
+      "Inside a Flutter ElevatedButton onPressed callback, you trigger a login",
+      "method on a Riverpod provider without rebuilding the button. Which do you call?"
+    ],
+    "options": {
+      "A": "ref.watch(authProvider.notifier)",
+      "B": "ref.read(authProvider.notifier)",
+      "C": "ref.invalidate(authProvider)"
+    },
+    "correct": "B",
+    "explanation": "Always use ref.read() inside callbacks/event handlers and reserve ref.watch() for build() methods.",
+    "videoUrl": "https://kerolos-adel.vercel.app/en/writing/flutter-riverpod-architecture",
+    "repoUrl": "https://github.com/eng-kerolos-adel/flutter-riverpod-template"
+  },
+  {
+    "id": "macos-ci-08",
+    "title": "Building macOS Apps from Windows",
+    "promptLines": [
+      "You develop Flutter/Electron on Windows and need signed macOS builds",
+      "without buying a MacBook. Which GitHub Actions runner gives you real macOS?"
+    ],
+    "options": {
+      "A": "runs-on: ubuntu-latest",
+      "B": "runs-on: macos-latest",
+      "C": "runs-on: windows-latest"
+    },
+    "correct": "B",
+    "explanation": "GitHub Actions provides free cloud macOS runners (macos-latest) for public repositories to build & archive macOS apps.",
+    "videoUrl": "https://kerolos-adel.vercel.app/en/writing/macos-github-actions",
+    "repoUrl": "https://github.com/eng-kerolos-adel/macOS-Github-Actions"
+  }
+]

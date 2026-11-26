@@ -1,0 +1,25 @@
+{
+  "options": {
+    "system-design": {
+      "label": "System Design Deep Dive",
+      "count": 0,
+      "voters": []
+    },
+    "flutter-arch": {
+      "label": "Flutter Clean Architecture",
+      "count": 0,
+      "voters": []
+    },
+    "nextjs-security": {
+      "label": "Next.js Production Security",
+      "count": 0,
+      "voters": []
+    },
+    "ts-cli": {
+      "label": "Build an Enterprise CLI in TS",
+      "count": 0,
+      "voters": []
+    }
+  },
+  "totalVotes": 0
+}

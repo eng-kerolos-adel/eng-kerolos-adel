@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Hire Kerolos Adel (Portfolio)
+    url: https://kerolos-adel.vercel.app/en/hire
+    about: Start a web (Next.js) or mobile (Flutter) project directly via the portfolio
+  - name: KeroCodes YouTube Channel
+    url: https://www.youtube.com/@kero-codes
+    about: Watch Arabic engineering tutorials on System Design, TypeScript, and Flutter
