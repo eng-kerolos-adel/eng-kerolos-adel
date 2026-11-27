@@ -22,22 +22,22 @@
     <text x="44" y="66" class="mono" font-size="11.5" fill="#b45309">b4ef1b8</text>
     <text x="108" y="66" class="mono" font-size="11.5" font-weight="700" fill="#0184ff">MNIS-Portal</text>
     <text x="262" y="66" class="mono" font-size="11.5" fill="#334155">Add Some Fixes For Packages</text>
-    <text x="658" y="66" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">12h ago</text>
+    <text x="658" y="66" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">1d ago</text>
     <circle cx="28" cy="93" r="4.5" fill="#0184ff" stroke="#ffffff" stroke-width="2"/>
     <text x="44" y="97" class="mono" font-size="11.5" fill="#b45309">cf27b7d</text>
     <text x="108" y="97" class="mono" font-size="11.5" font-weight="700" fill="#0184ff">MNIS-Backend</text>
     <text x="262" y="97" class="mono" font-size="11.5" fill="#334155">Add Some Fixes For Packages</text>
-    <text x="658" y="97" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">12h ago</text>
+    <text x="658" y="97" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">1d ago</text>
     <circle cx="28" cy="124" r="4.5" fill="#0184ff" stroke="#ffffff" stroke-width="2"/>
     <text x="44" y="128" class="mono" font-size="11.5" fill="#b45309">b7aeb5b</text>
     <text x="108" y="128" class="mono" font-size="11.5" font-weight="700" fill="#0184ff">MNIS-Graduation-P…</text>
     <text x="262" y="128" class="mono" font-size="11.5" fill="#334155">Add Some Fixes For Packages</text>
-    <text x="658" y="128" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">12h ago</text>
+    <text x="658" y="128" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">1d ago</text>
     <circle cx="28" cy="155" r="4.5" fill="#0184ff" stroke="#ffffff" stroke-width="2"/>
     <text x="44" y="159" class="mono" font-size="11.5" fill="#b45309">454ebe3</text>
     <text x="108" y="159" class="mono" font-size="11.5" font-weight="700" fill="#0184ff">MNIS-Flutter</text>
     <text x="262" y="159" class="mono" font-size="11.5" fill="#334155">Add Some Fixes</text>
-    <text x="658" y="159" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">2d ago</text>
+    <text x="658" y="159" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">3d ago</text>
     <circle cx="28" cy="186" r="4.5" fill="#0184ff" stroke="#ffffff" stroke-width="2"/>
     <text x="44" y="190" class="mono" font-size="11.5" fill="#b45309">d1e7622</text>
     <text x="108" y="190" class="mono" font-size="11.5" font-weight="700" fill="#0184ff">merkle-tree-ts</text>
