@@ -6,7 +6,7 @@
       <stop offset="100%" stop-color="#eff6ff"/>
     </linearGradient>
     <radialGradient id="hGlow_light" cx="85%" cy="18%" r="55%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="0%" stop-color="#0184ff" stop-opacity="0.11"/>
       <stop offset="55%" stop-color="#0184ff" stop-opacity="0.05"/>
       <stop offset="100%" stop-color="#0184ff" stop-opacity="0"/>
     </radialGradient>
@@ -53,8 +53,8 @@
 
     <g transform="translate(0, 190)">
       <rect x="0" y="0" width="186" height="28" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
-      <circle cx="14" cy="14" r="3.5" fill="#f59e0b"/>
-      <text x="26" y="18.5" class="mono" font-size="11.5" fill="#334155">Cairo · 22°C · Overcast</text>
+      <circle cx="14" cy="14" r="3.5" fill="#38bdf8"/>
+      <text x="26" y="18.5" class="mono" font-size="11.5" fill="#334155">Cairo · 15°C · Partly Cloudy</text>
 
       <rect x="198" y="0" width="144" height="28" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
       <text x="212" y="18.5" class="mono" font-size="11.5" fill="#334155">CS @ Thebes Academy</text>
@@ -85,7 +85,7 @@
       <text x="36" y="48"><tspan fill="#475569">focus:</tspan> <tspan fill="#b45309">"UI craft + architecture"</tspan><tspan fill="#94a3b8">,</tspan></text>
 
       <text x="0" y="72" fill="#94a3b8">4</text>
-      <text x="36" y="72"><tspan fill="#475569">activeRepo:</tspan> <tspan fill="#0284c7">"eng-kerolos-adel (4h ago)"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="36" y="72"><tspan fill="#475569">activeRepo:</tspan> <tspan fill="#0284c7">"MNIS-Backend (1d ago)"</tspan><tspan fill="#94a3b8">,</tspan></text>
 
       <text x="0" y="96" fill="#94a3b8">5</text>
       <text x="36" y="96"><tspan fill="#475569">designRoots:</tspan> <tspan fill="#ea580c">true</tspan><tspan fill="#94a3b8">,</tspan></text>
