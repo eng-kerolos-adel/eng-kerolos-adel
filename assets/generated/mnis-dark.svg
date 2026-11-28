@@ -26,7 +26,7 @@
     <rect x="0" y="12" width="3" height="40" rx="1.5" fill="#00B4AB"/>
     <text x="16" y="26" class="sans" font-size="15" font-weight="700" fill="#f8fafc">MNIS-Flutter</text>
     <text x="16" y="46" class="mono" font-size="11" fill="#64748b">Mobile Client · Dart</text>
-    <text x="326" y="26" text-anchor="end" class="mono" font-size="10.5" fill="#10b981">3h ago</text>
+    <text x="326" y="26" text-anchor="end" class="mono" font-size="10.5" fill="#10b981">17h ago</text>
   </g>
 
   <g transform="translate(22, 122)">
@@ -34,7 +34,7 @@
     <rect x="0" y="12" width="3" height="40" rx="1.5" fill="#0184ff"/>
     <text x="16" y="26" class="sans" font-size="15" font-weight="700" fill="#f8fafc">MNIS-Portal</text>
     <text x="16" y="46" class="mono" font-size="11" fill="#64748b">Web Dashboard · TypeScript</text>
-    <text x="326" y="26" text-anchor="end" class="mono" font-size="10.5" fill="#38bdf8">3h ago</text>
+    <text x="326" y="26" text-anchor="end" class="mono" font-size="10.5" fill="#38bdf8">17h ago</text>
   </g>
 
   <g transform="translate(426, 62)">
@@ -42,7 +42,7 @@
     <text x="18" y="28" class="mono" font-size="10.5" font-weight="700" fill="#38bdf8">CORE API SERVICE</text>
     <text x="18" y="56" class="sans" font-size="20" font-weight="800" fill="#f8fafc">MNIS-Backend</text>
     <text x="18" y="84" class="mono" font-size="11" fill="#cbd5e1">TypeScript · REST / Auth / Sync</text>
-    <text x="298" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#10b981">3h ago</text>
+    <text x="298" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#10b981">17h ago</text>
   </g>
 
   <g transform="translate(806, 62)">
@@ -50,6 +50,6 @@
     <text x="18" y="28" class="mono" font-size="10.5" font-weight="700" fill="#a78bfa">SYSTEM UMBRELLA</text>
     <text x="18" y="56" class="sans" font-size="19" font-weight="800" fill="#f8fafc">MNIS-Graduation-Project</text>
     <text x="18" y="84" class="mono" font-size="11" fill="#cbd5e1">TypeScript · Specs &amp; Architecture</text>
-    <text x="354" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#10b981">3h ago</text>
+    <text x="354" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#10b981">17h ago</text>
   </g>
 </svg>
