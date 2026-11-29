@@ -10,7 +10,7 @@
     <rect x="0" y="0" width="278" height="78" rx="10" fill="#121622" stroke="#1f2937"/>
     <circle cx="18" cy="22" r="4" fill="#10b981"/>
     <text x="30" y="26" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">Portfolio &amp; MCP</text>
-    <text x="262" y="26" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#10b981">HTTP 200 · 2284ms</text>
+    <text x="262" y="26" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#10b981">HTTP 200 · 2572ms</text>
     <text x="18" y="46" class="mono" font-size="10.5" fill="#94a3b8">kerolos-adel.vercel.app</text>
     <rect x="18" y="58" width="242" height="5" rx="2.5" fill="#1e293b"/>
     <rect x="18" y="58" width="44" height="5" rx="2.5" fill="#0184ff"/>
@@ -19,27 +19,27 @@
     <rect x="0" y="0" width="278" height="78" rx="10" fill="#121622" stroke="#1f2937"/>
     <circle cx="18" cy="22" r="4" fill="#10b981"/>
     <text x="30" y="26" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">Amonious Mourad</text>
-    <text x="262" y="26" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#10b981">HTTP 200 · 227ms</text>
+    <text x="262" y="26" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#10b981">HTTP 200 · 262ms</text>
     <text x="18" y="46" class="mono" font-size="10.5" fill="#94a3b8">manss-portfolio.vercel.app</text>
     <rect x="18" y="58" width="242" height="5" rx="2.5" fill="#1e293b"/>
-    <rect x="18" y="58" width="206" height="5" rx="2.5" fill="#10b981"/>
+    <rect x="18" y="58" width="201" height="5" rx="2.5" fill="#10b981"/>
   </g>
   <g transform="translate(608, 42)">
     <rect x="0" y="0" width="278" height="78" rx="10" fill="#121622" stroke="#1f2937"/>
     <circle cx="18" cy="22" r="4" fill="#10b981"/>
     <text x="30" y="26" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">Nevin Assad</text>
-    <text x="262" y="26" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#10b981">HTTP 200 · 243ms</text>
+    <text x="262" y="26" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#10b981">HTTP 200 · 335ms</text>
     <text x="18" y="46" class="mono" font-size="10.5" fill="#94a3b8">nevin-xi.vercel.app</text>
     <rect x="18" y="58" width="242" height="5" rx="2.5" fill="#1e293b"/>
-    <rect x="18" y="58" width="203" height="5" rx="2.5" fill="#10b981"/>
+    <rect x="18" y="58" width="189" height="5" rx="2.5" fill="#10b981"/>
   </g>
   <g transform="translate(902, 42)">
     <rect x="0" y="0" width="278" height="78" rx="10" fill="#121622" stroke="#1f2937"/>
     <circle cx="18" cy="22" r="4" fill="#10b981"/>
     <text x="30" y="26" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">SDUI Starter</text>
-    <text x="262" y="26" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#10b981">HTTP 200 · 266ms</text>
+    <text x="262" y="26" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#10b981">HTTP 200 · 403ms</text>
     <text x="18" y="46" class="mono" font-size="10.5" fill="#94a3b8">sdui-starter.vercel.app</text>
     <rect x="18" y="58" width="242" height="5" rx="2.5" fill="#1e293b"/>
-    <rect x="18" y="58" width="198" height="5" rx="2.5" fill="#10b981"/>
+    <rect x="18" y="58" width="177" height="5" rx="2.5" fill="#10b981"/>
   </g>
 </svg>
