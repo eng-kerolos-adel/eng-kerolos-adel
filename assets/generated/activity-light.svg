@@ -24,10 +24,10 @@
     <text x="262" y="66" class="mono" font-size="11.5" fill="#334155">Add SMS Verification</text>
     <text x="658" y="66" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">1d ago</text>
     <circle cx="28" cy="93" r="4.5" fill="#0184ff" stroke="#ffffff" stroke-width="2"/>
-    <text x="44" y="97" class="mono" font-size="11.5" fill="#b45309">5ac48a6</text>
+    <text x="44" y="97" class="mono" font-size="11.5" fill="#b45309">2b19d7b</text>
     <text x="108" y="97" class="mono" font-size="11.5" font-weight="700" fill="#0184ff">eng-kerolos-adel</text>
-    <text x="262" y="97" class="mono" font-size="11.5" fill="#334155">chore(profile): sync live telemet…</text>
-    <text x="658" y="97" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">5h ago</text>
+    <text x="262" y="97" class="mono" font-size="11.5" fill="#334155">chore(snake): update cobalt contr…</text>
+    <text x="658" y="97" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">4h ago</text>
     <circle cx="28" cy="124" r="4.5" fill="#0184ff" stroke="#ffffff" stroke-width="2"/>
     <text x="44" y="128" class="mono" font-size="11.5" fill="#b45309">5cf5fc3</text>
     <text x="108" y="128" class="mono" font-size="11.5" font-weight="700" fill="#0184ff">MNIS-Graduation-P…</text>
