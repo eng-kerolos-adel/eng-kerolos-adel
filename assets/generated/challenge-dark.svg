@@ -14,21 +14,21 @@
     <circle cx="18" cy="17" r="4" fill="#ef4444"/>
     <circle cx="32" cy="17" r="4" fill="#f59e0b"/>
     <circle cx="46" cy="17" r="4" fill="#10b981"/>
-    <text x="64" y="21" class="mono" font-size="11" fill="#64748b">kerocodes_challenge.ts · <tspan fill="#38bdf8">#merkle-tree-01</tspan></text>
+    <text x="64" y="21" class="mono" font-size="11" fill="#64748b">kerocodes_challenge.ts · <tspan fill="#38bdf8">#bloom-filter-02</tspan></text>
 
-    <text x="20" y="60" class="sans" font-size="16" font-weight="700" fill="#f8fafc">Merkle Tree Integrity Check</text>
-    <text x="20" y="84" class="sans" font-size="13" fill="#cbd5e1">A 10 GB file is split into 1,000,000 chunks inside a Merkle Tree.</text>
-    <text x="20" y="103" class="sans" font-size="13" fill="#cbd5e1">Exactly 1 byte changes. How many hashes must you check to pinpoint it?</text>
+    <text x="20" y="60" class="sans" font-size="16" font-weight="700" fill="#f8fafc">Bloom Filter Membership Guarantee</text>
+    <text x="20" y="84" class="sans" font-size="13" fill="#cbd5e1">A Bloom Filter checks if a username is already taken across 100M records.</text>
+    <text x="20" y="103" class="sans" font-size="13" fill="#cbd5e1">If the Bloom Filter returns &apos;NOT PRESENT&apos;, what can you guarantee?</text>
 
     <g transform="translate(20, 126)" class="mono" font-size="10.5">
       <rect x="0" y="0" width="224" height="44" rx="8" fill="#121622" stroke="#1f2937"/>
-      <text x="12" y="26" fill="#38bdf8">[A] <tspan fill="#f8fafc">O(1) — 1 hash check</tspan></text>
+      <text x="12" y="26" fill="#38bdf8">[A] <tspan fill="#f8fafc">It might still exist (false…</tspan></text>
 
       <rect x="238" y="0" width="224" height="44" rx="8" fill="#121622" stroke="#1f2937"/>
-      <text x="250" y="26" fill="#38bdf8">[B] <tspan fill="#f8fafc">O(log N) — ~20 checks</tspan></text>
+      <text x="250" y="26" fill="#38bdf8">[B] <tspan fill="#f8fafc">It is 100% definitely NOT p…</tspan></text>
 
       <rect x="476" y="0" width="224" height="44" rx="8" fill="#121622" stroke="#1f2937"/>
-      <text x="488" y="26" fill="#38bdf8">[C] <tspan fill="#f8fafc">O(N) — 1M hash checks</tspan></text>
+      <text x="488" y="26" fill="#38bdf8">[C] <tspan fill="#f8fafc">You must still query the DB…</tspan></text>
     </g>
   </g>
 

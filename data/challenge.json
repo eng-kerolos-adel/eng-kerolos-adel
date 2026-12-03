@@ -1,21 +1,21 @@
 {
-  "id": "merkle-tree-01",
-  "weekIndex": 0,
-  "anchorWeek": 2969,
-  "title": "Merkle Tree Integrity Check",
+  "id": "bloom-filter-02",
+  "title": "Bloom Filter Membership Guarantee",
   "promptLines": [
-    "A 10 GB file is split into 1,000,000 chunks inside a Merkle Tree.",
-    "Exactly 1 byte changes. How many hashes must you check to pinpoint it?"
+    "A Bloom Filter checks if a username is already taken across 100M records.",
+    "If the Bloom Filter returns 'NOT PRESENT', what can you guarantee?"
   ],
   "options": {
-    "A": "O(1) — 1 hash check",
-    "B": "O(log N) — ~20 checks",
-    "C": "O(N) — 1M hash checks"
+    "A": "It might still exist (false negative)",
+    "B": "It is 100% definitely NOT present",
+    "C": "You must still query the DB to be sure"
   },
   "correct": "B",
-  "explanation": "Merkle Trees narrow down a single modified chunk in O(log2 N) steps — for 1,000,000 chunks, log2(1,000,000) is ~20 hashes!",
-  "videoUrl": "https://www.youtube.com/watch?v=CIx-NtBT1Wg",
-  "repoUrl": "https://github.com/eng-kerolos-adel/merkle-tree-ts",
+  "explanation": "Bloom Filters can produce false positives, but they NEVER produce false negatives — 'NOT PRESENT' is 100% certain!",
+  "videoUrl": "https://www.youtube.com/watch?v=9h5QFJCBd5M",
+  "repoUrl": "https://github.com/eng-kerolos-adel/bloom-filter-redis",
+  "weekIndex": 1,
+  "anchorWeek": 2969,
   "totalAttempts": 0,
   "correctCount": 0,
   "attemptedUsers": [],
