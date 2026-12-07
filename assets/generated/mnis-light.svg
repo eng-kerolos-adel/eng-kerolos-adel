@@ -26,7 +26,7 @@
     <rect x="0" y="12" width="3" height="40" rx="1.5" fill="#00B4AB"/>
     <text x="16" y="26" class="sans" font-size="15" font-weight="700" fill="#0f172a">MNIS-Flutter</text>
     <text x="16" y="46" class="mono" font-size="11" fill="#64748b">Mobile Client · Dart</text>
-    <text x="326" y="26" text-anchor="end" class="mono" font-size="10.5" fill="#10b981">3d ago</text>
+    <text x="326" y="26" text-anchor="end" class="mono" font-size="10.5" fill="#10b981">4d ago</text>
   </g>
 
   <g transform="translate(22, 122)">
