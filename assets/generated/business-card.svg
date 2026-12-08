@@ -31,7 +31,7 @@
 
     <rect x="812" y="0" width="260" height="36" rx="9" fill="#121622" stroke="#1e293b"/>
     <circle cx="832" cy="18" r="4.5" fill="#10b981"/>
-    <text x="848" y="23" class="mono" font-size="13" fill="#34d399">Available · Cairo · 11°C</text>
+    <text x="848" y="23" class="mono" font-size="13" fill="#34d399">Available · Cairo · 14°C</text>
   </g>
 
   <!-- Main Identity -->
