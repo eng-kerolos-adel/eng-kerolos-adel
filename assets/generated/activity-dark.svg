@@ -39,10 +39,10 @@
     <text x="262" y="159" class="mono" font-size="11.5" fill="#cbd5e1">Add SMS Verification</text>
     <text x="658" y="159" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">11d ago</text>
     <circle cx="28" cy="186" r="4.5" fill="#0184ff" stroke="#090b10" stroke-width="2"/>
-    <text x="44" y="190" class="mono" font-size="11.5" fill="#fbbf24">e4d0115</text>
+    <text x="44" y="190" class="mono" font-size="11.5" fill="#fbbf24">bc465a4</text>
     <text x="108" y="190" class="mono" font-size="11.5" font-weight="700" fill="#38bdf8">eng-kerolos-adel</text>
-    <text x="262" y="190" class="mono" font-size="11.5" fill="#cbd5e1">chore(profile): sync live telemet…</text>
-    <text x="658" y="190" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">9h ago</text>
+    <text x="262" y="190" class="mono" font-size="11.5" fill="#cbd5e1">chore(snake): update cobalt contr…</text>
+    <text x="658" y="190" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">5h ago</text>
   </g>
 
   <!-- Right Panel: Cobalt Contribution Heatmap -->
