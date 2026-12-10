@@ -1,20 +1,20 @@
 {
-  "id": "bloom-filter-02",
-  "title": "Bloom Filter Membership Guarantee",
+  "id": "tab-sync-03",
+  "title": "Zero-Backend Cross-Tab Sync",
   "promptLines": [
-    "A Bloom Filter checks if a username is already taken across 100M records.",
-    "If the Bloom Filter returns 'NOT PRESENT', what can you guarantee?"
+    "You want instant logout & theme sync across open browser tabs on the same origin",
+    "without WebSockets or polling a backend. Which native Web API solves this?"
   ],
   "options": {
-    "A": "It might still exist (false negative)",
-    "B": "It is 100% definitely NOT present",
-    "C": "You must still query the DB to be sure"
+    "A": "navigator.sendBeacon()",
+    "B": "BroadcastChannel API",
+    "C": "IntersectionObserver API"
   },
   "correct": "B",
-  "explanation": "Bloom Filters can produce false positives, but they NEVER produce false negatives — 'NOT PRESENT' is 100% certain!",
-  "videoUrl": "https://www.youtube.com/watch?v=9h5QFJCBd5M",
-  "repoUrl": "https://github.com/eng-kerolos-adel/bloom-filter-redis",
-  "weekIndex": 1,
+  "explanation": "BroadcastChannel lets same-origin tabs, iframes, and workers exchange messages instantaneously in ~3 lines of JS.",
+  "videoUrl": "https://www.youtube.com/watch?v=s4D0_qzVEEM",
+  "repoUrl": "https://github.com/eng-kerolos-adel/tab-sync",
+  "weekIndex": 2,
   "anchorWeek": 2969,
   "totalAttempts": 0,
   "correctCount": 0,
