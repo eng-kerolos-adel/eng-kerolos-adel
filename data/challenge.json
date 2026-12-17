@@ -1,20 +1,20 @@
 {
-  "id": "tab-sync-03",
-  "title": "Zero-Backend Cross-Tab Sync",
+  "id": "web-sec-04",
+  "title": "JWT Cookie XSS Hardening",
   "promptLines": [
-    "You want instant logout & theme sync across open browser tabs on the same origin",
-    "without WebSockets or polling a backend. Which native Web API solves this?"
+    "You store a session token in the browser and want to block JavaScript",
+    "(and XSS scripts) from ever reading it via document.cookie. What flag stops it?"
   ],
   "options": {
-    "A": "navigator.sendBeacon()",
-    "B": "BroadcastChannel API",
-    "C": "IntersectionObserver API"
+    "A": "SameSite=Strict alone",
+    "B": "HttpOnly",
+    "C": "Max-Age=3600"
   },
   "correct": "B",
-  "explanation": "BroadcastChannel lets same-origin tabs, iframes, and workers exchange messages instantaneously in ~3 lines of JS.",
-  "videoUrl": "https://www.youtube.com/watch?v=s4D0_qzVEEM",
-  "repoUrl": "https://github.com/eng-kerolos-adel/tab-sync",
-  "weekIndex": 2,
+  "explanation": "HttpOnly prevents client-side scripts from accessing the cookie via document.cookie, while SameSite mitigates CSRF.",
+  "videoUrl": "https://www.youtube.com/watch?v=3W0Y5idDpM0",
+  "repoUrl": "https://github.com/eng-kerolos-adel/web-security-top5",
+  "weekIndex": 3,
   "anchorWeek": 2969,
   "totalAttempts": 0,
   "correctCount": 0,
