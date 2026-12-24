@@ -1,20 +1,20 @@
 {
-  "id": "web-sec-04",
-  "title": "JWT Cookie XSS Hardening",
+  "id": "otp-ux-05",
+  "title": "Production OTP Input Engineering",
   "promptLines": [
-    "You store a session token in the browser and want to block JavaScript",
-    "(and XSS scripts) from ever reading it via document.cookie. What flag stops it?"
+    "A user copies a 6-digit OTP SMS and pastes it into box #1 of a React OTP screen.",
+    "What prevents sluggish UX and ensures instant auto-submit?"
   ],
   "options": {
-    "A": "SameSite=Strict alone",
-    "B": "HttpOnly",
-    "C": "Max-Age=3600"
+    "A": "6 uncontrolled refs + onPaste split",
+    "B": "Re-rendering the form per keystroke",
+    "C": "Disabling paste on the input"
   },
-  "correct": "B",
-  "explanation": "HttpOnly prevents client-side scripts from accessing the cookie via document.cookie, while SameSite mitigates CSRF.",
-  "videoUrl": "https://www.youtube.com/watch?v=3W0Y5idDpM0",
-  "repoUrl": "https://github.com/eng-kerolos-adel/web-security-top5",
-  "weekIndex": 3,
+  "correct": "A",
+  "explanation": "Handling onPaste across 6 digit slots, distributing characters cleanly, and using autocomplete='one-time-code' makes OTP frictionless.",
+  "videoUrl": "https://kerolos-adel.vercel.app/en/writing/otp-mastery",
+  "repoUrl": "https://kerolos-adel.vercel.app/en/writing/otp-mastery",
+  "weekIndex": 4,
   "anchorWeek": 2969,
   "totalAttempts": 0,
   "correctCount": 0,

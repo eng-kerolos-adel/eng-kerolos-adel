@@ -14,21 +14,21 @@
     <circle cx="18" cy="17" r="4" fill="#ef4444"/>
     <circle cx="32" cy="17" r="4" fill="#f59e0b"/>
     <circle cx="46" cy="17" r="4" fill="#10b981"/>
-    <text x="64" y="21" class="mono" font-size="11" fill="#64748b">kerocodes_challenge.ts · <tspan fill="#38bdf8">#web-sec-04</tspan></text>
+    <text x="64" y="21" class="mono" font-size="11" fill="#64748b">kerocodes_challenge.ts · <tspan fill="#38bdf8">#otp-ux-05</tspan></text>
 
-    <text x="20" y="60" class="sans" font-size="16" font-weight="700" fill="#f8fafc">JWT Cookie XSS Hardening</text>
-    <text x="20" y="84" class="sans" font-size="13" fill="#cbd5e1">You store a session token in the browser and want to block JavaScript</text>
-    <text x="20" y="103" class="sans" font-size="13" fill="#cbd5e1">(and XSS scripts) from ever reading it via document.cookie. What flag stops it?</text>
+    <text x="20" y="60" class="sans" font-size="16" font-weight="700" fill="#f8fafc">Production OTP Input Engineering</text>
+    <text x="20" y="84" class="sans" font-size="13" fill="#cbd5e1">A user copies a 6-digit OTP SMS and pastes it into box #1 of a React OTP screen.</text>
+    <text x="20" y="103" class="sans" font-size="13" fill="#cbd5e1">What prevents sluggish UX and ensures instant auto-submit?</text>
 
     <g transform="translate(20, 126)" class="mono" font-size="10.5">
       <rect x="0" y="0" width="224" height="44" rx="8" fill="#121622" stroke="#1f2937"/>
-      <text x="12" y="26" fill="#38bdf8">[A] <tspan fill="#f8fafc">SameSite=Strict alone</tspan></text>
+      <text x="12" y="26" fill="#38bdf8">[A] <tspan fill="#f8fafc">6 uncontrolled refs + onPas…</tspan></text>
 
       <rect x="238" y="0" width="224" height="44" rx="8" fill="#121622" stroke="#1f2937"/>
-      <text x="250" y="26" fill="#38bdf8">[B] <tspan fill="#f8fafc">HttpOnly</tspan></text>
+      <text x="250" y="26" fill="#38bdf8">[B] <tspan fill="#f8fafc">Re-rendering the form per k…</tspan></text>
 
       <rect x="476" y="0" width="224" height="44" rx="8" fill="#121622" stroke="#1f2937"/>
-      <text x="488" y="26" fill="#38bdf8">[C] <tspan fill="#f8fafc">Max-Age=3600</tspan></text>
+      <text x="488" y="26" fill="#38bdf8">[C] <tspan fill="#f8fafc">Disabling paste on the input</tspan></text>
     </g>
   </g>
 
