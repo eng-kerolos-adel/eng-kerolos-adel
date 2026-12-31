@@ -14,21 +14,21 @@
     <circle cx="18" cy="17" r="4" fill="#ef4444"/>
     <circle cx="32" cy="17" r="4" fill="#f59e0b"/>
     <circle cx="46" cy="17" r="4" fill="#10b981"/>
-    <text x="64" y="21" class="mono" font-size="11" fill="#64748b">kerocodes_challenge.ts · <tspan fill="#0184ff">#otp-ux-05</tspan></text>
+    <text x="64" y="21" class="mono" font-size="11" fill="#64748b">kerocodes_challenge.ts · <tspan fill="#0184ff">#next-perf-06</tspan></text>
 
-    <text x="20" y="60" class="sans" font-size="16" font-weight="700" fill="#0f172a">Production OTP Input Engineering</text>
-    <text x="20" y="84" class="sans" font-size="13" fill="#334155">A user copies a 6-digit OTP SMS and pastes it into box #1 of a React OTP screen.</text>
-    <text x="20" y="103" class="sans" font-size="13" fill="#334155">What prevents sluggish UX and ensures instant auto-submit?</text>
+    <text x="20" y="60" class="sans" font-size="16" font-weight="700" fill="#0f172a">Next.js LCP &amp; Bundle Budget</text>
+    <text x="20" y="84" class="sans" font-size="13" fill="#334155">Your Next.js landing page hero image is lazy-loaded and LCP is 3.8s.</text>
+    <text x="20" y="103" class="sans" font-size="13" fill="#334155">What is the highest-impact fix for your above-the-fold hero image?</text>
 
     <g transform="translate(20, 126)" class="mono" font-size="10.5">
       <rect x="0" y="0" width="224" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
-      <text x="12" y="26" fill="#0184ff">[A] <tspan fill="#0f172a">6 uncontrolled refs + onPas…</tspan></text>
+      <text x="12" y="26" fill="#0184ff">[A] <tspan fill="#0f172a">Set loading=&apos;lazy&apos; on the h…</tspan></text>
 
       <rect x="238" y="0" width="224" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
-      <text x="250" y="26" fill="#0184ff">[B] <tspan fill="#0f172a">Re-rendering the form per k…</tspan></text>
+      <text x="250" y="26" fill="#0184ff">[B] <tspan fill="#0f172a">Use next/image with priority</tspan></text>
 
       <rect x="476" y="0" width="224" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
-      <text x="488" y="26" fill="#0184ff">[C] <tspan fill="#0f172a">Disabling paste on the input</tspan></text>
+      <text x="488" y="26" fill="#0184ff">[C] <tspan fill="#0f172a">Convert hero into a Client…</tspan></text>
     </g>
   </g>
 

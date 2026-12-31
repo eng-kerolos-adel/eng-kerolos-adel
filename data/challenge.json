@@ -1,20 +1,20 @@
 {
-  "id": "otp-ux-05",
-  "title": "Production OTP Input Engineering",
+  "id": "next-perf-06",
+  "title": "Next.js LCP & Bundle Budget",
   "promptLines": [
-    "A user copies a 6-digit OTP SMS and pastes it into box #1 of a React OTP screen.",
-    "What prevents sluggish UX and ensures instant auto-submit?"
+    "Your Next.js landing page hero image is lazy-loaded and LCP is 3.8s.",
+    "What is the highest-impact fix for your above-the-fold hero image?"
   ],
   "options": {
-    "A": "6 uncontrolled refs + onPaste split",
-    "B": "Re-rendering the form per keystroke",
-    "C": "Disabling paste on the input"
+    "A": "Set loading='lazy' on the hero",
+    "B": "Use next/image with priority",
+    "C": "Convert hero into a Client Component"
   },
-  "correct": "A",
-  "explanation": "Handling onPaste across 6 digit slots, distributing characters cleanly, and using autocomplete='one-time-code' makes OTP frictionless.",
-  "videoUrl": "https://kerolos-adel.vercel.app/en/writing/otp-mastery",
-  "repoUrl": "https://kerolos-adel.vercel.app/en/writing/otp-mastery",
-  "weekIndex": 4,
+  "correct": "B",
+  "explanation": "Above-the-fold LCP images should NEVER be lazy-loaded — setting priority preloads the image immediately.",
+  "videoUrl": "https://kerolos-adel.vercel.app/en/writing/web-performance",
+  "repoUrl": "https://kerolos-adel.vercel.app/en/writing/web-performance",
+  "weekIndex": 5,
   "anchorWeek": 2969,
   "totalAttempts": 0,
   "correctCount": 0,
