@@ -41,10 +41,10 @@
 
     <g transform="translate(64, 272)" class="mono" font-size="17">
       <rect x="0" y="0" width="210" height="44" rx="10" fill="#121622" stroke="#1e293b"/>
-      <text x="105" y="28" text-anchor="middle" fill="#f8fafc">60 Videos</text>
+      <text x="105" y="28" text-anchor="middle" fill="#f8fafc">— Videos</text>
 
       <rect x="230" y="0" width="220" height="44" rx="10" fill="#121622" stroke="#1e293b"/>
-      <text x="340" y="28" text-anchor="middle" fill="#38bdf8">13.6K Views</text>
+      <text x="340" y="28" text-anchor="middle" fill="#38bdf8">0 Views</text>
 
       <rect x="470" y="0" width="220" height="44" rx="10" fill="#121622" stroke="#1e293b"/>
       <text x="580" y="28" text-anchor="middle" fill="#10b981">51 GitHub Repos</text>
